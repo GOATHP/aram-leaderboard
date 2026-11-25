@@ -17372,5 +17372,481 @@
     ]
    }
   ]
+ },
+ {
+  "id": "op-beddafe86e",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": false,
+    "kills": 73,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Nidalee",
+      "kills": 19,
+      "deaths": 15,
+      "assists": 24,
+      "damage": 70890,
+      "taken": 50444,
+      "gold": 22574
+     },
+     {
+      "name": "분위기 메이커",
+      "champion": "Volibear",
+      "kills": 21,
+      "deaths": 9,
+      "assists": 31,
+      "damage": 102332,
+      "taken": 36961,
+      "gold": 26876
+     },
+     {
+      "name": "정반푸",
+      "champion": "Skarner",
+      "kills": 5,
+      "deaths": 18,
+      "assists": 36,
+      "damage": 39611,
+      "taken": 111860,
+      "gold": 20816
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "Fizz",
+      "kills": 9,
+      "deaths": 13,
+      "assists": 27,
+      "damage": 41793,
+      "taken": 51020,
+      "gold": 21639
+     },
+     {
+      "name": "막창의 신 박진원",
+      "champion": "Qiyana",
+      "kills": 19,
+      "deaths": 16,
+      "assists": 13,
+      "damage": 82587,
+      "taken": 43033,
+      "gold": 23044
+     }
+    ]
+   },
+   {
+    "win": true,
+    "kills": 71,
+    "players": [
+     {
+      "name": "3번갈비뼈돌출",
+      "champion": "Varus",
+      "kills": 16,
+      "deaths": 16,
+      "assists": 25,
+      "damage": 55586,
+      "taken": 38304,
+      "gold": 24165
+     },
+     {
+      "name": "아 리",
+      "champion": "Veigar",
+      "kills": 6,
+      "deaths": 14,
+      "assists": 31,
+      "damage": 31581,
+      "taken": 39332,
+      "gold": 21623
+     },
+     {
+      "name": "공수가라사데",
+      "champion": "Kaisa",
+      "kills": 15,
+      "deaths": 15,
+      "assists": 24,
+      "damage": 61586,
+      "taken": 39040,
+      "gold": 21913
+     },
+     {
+      "name": "앙 졸리지 졸리냐",
+      "champion": "Fiora",
+      "kills": 27,
+      "deaths": 18,
+      "assists": 23,
+      "damage": 93805,
+      "taken": 100916,
+      "gold": 27422
+     },
+     {
+      "name": "FA Boom",
+      "champion": "Rakan",
+      "kills": 7,
+      "deaths": 10,
+      "assists": 50,
+      "damage": 27818,
+      "taken": 151511,
+      "gold": 22699
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-bae6d05643",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 76,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Seraphine",
+      "kills": 9,
+      "deaths": 12,
+      "assists": 48,
+      "damage": 24911,
+      "taken": 30142,
+      "gold": 17979
+     },
+     {
+      "name": "분위기 메이커",
+      "champion": "Tristana",
+      "kills": 13,
+      "deaths": 14,
+      "assists": 25,
+      "damage": 32167,
+      "taken": 41071,
+      "gold": 19048
+     },
+     {
+      "name": "정반푸",
+      "champion": "Hecarim",
+      "kills": 16,
+      "deaths": 12,
+      "assists": 26,
+      "damage": 37904,
+      "taken": 46762,
+      "gold": 18886
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "Galio",
+      "kills": 8,
+      "deaths": 8,
+      "assists": 42,
+      "damage": 28528,
+      "taken": 35664,
+      "gold": 18048
+     },
+     {
+      "name": "막창의 신 박진원",
+      "champion": "Sylas",
+      "kills": 30,
+      "deaths": 10,
+      "assists": 27,
+      "damage": 67265,
+      "taken": 61760,
+      "gold": 21675
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 56,
+    "players": [
+     {
+      "name": "롯데우승만남음",
+      "champion": "Udyr",
+      "kills": 5,
+      "deaths": 16,
+      "assists": 20,
+      "damage": 15490,
+      "taken": 41865,
+      "gold": 16443
+     },
+     {
+      "name": "갱개미",
+      "champion": "Jhin",
+      "kills": 13,
+      "deaths": 11,
+      "assists": 23,
+      "damage": 41982,
+      "taken": 27706,
+      "gold": 19131
+     },
+     {
+      "name": "임병갑",
+      "champion": "Kassadin",
+      "kills": 12,
+      "deaths": 16,
+      "assists": 21,
+      "damage": 43034,
+      "taken": 51151,
+      "gold": 17545
+     },
+     {
+      "name": "돌딱멩",
+      "champion": "Gangplank",
+      "kills": 18,
+      "deaths": 13,
+      "assists": 17,
+      "damage": 45277,
+      "taken": 40041,
+      "gold": 20090
+     },
+     {
+      "name": "크리스티아누호날두두스산투스아베",
+      "champion": "Karthus",
+      "kills": 8,
+      "deaths": 20,
+      "assists": 27,
+      "damage": 45024,
+      "taken": 44042,
+      "gold": 17860
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-dd8b9b6277",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": false,
+    "kills": 60,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Yunara",
+      "kills": 7,
+      "deaths": 11,
+      "assists": 22,
+      "damage": 20663,
+      "taken": 25589,
+      "gold": 15285
+     },
+     {
+      "name": "갱호우주의보",
+      "champion": "Lillia",
+      "kills": 10,
+      "deaths": 11,
+      "assists": 19,
+      "damage": 35550,
+      "taken": 34652,
+      "gold": 15596
+     },
+     {
+      "name": "정반푸",
+      "champion": "Locke",
+      "kills": 10,
+      "deaths": 14,
+      "assists": 24,
+      "damage": 26906,
+      "taken": 35199,
+      "gold": 14976
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "MonkeyKing",
+      "kills": 16,
+      "deaths": 14,
+      "assists": 15,
+      "damage": 35728,
+      "taken": 47190,
+      "gold": 16509
+     },
+     {
+      "name": "막창의 신 박진원",
+      "champion": "TwistedFate",
+      "kills": 17,
+      "deaths": 10,
+      "assists": 28,
+      "damage": 46691,
+      "taken": 22517,
+      "gold": 18485
+     }
+    ]
+   },
+   {
+    "win": true,
+    "kills": 60,
+    "players": [
+     {
+      "name": "superbomber",
+      "champion": "Varus",
+      "kills": 12,
+      "deaths": 12,
+      "assists": 28,
+      "damage": 33043,
+      "taken": 26364,
+      "gold": 18035
+     },
+     {
+      "name": "통통함",
+      "champion": "Ashe",
+      "kills": 4,
+      "deaths": 10,
+      "assists": 25,
+      "damage": 10535,
+      "taken": 21695,
+      "gold": 14635
+     },
+     {
+      "name": "태정이바보다",
+      "champion": "Irelia",
+      "kills": 23,
+      "deaths": 11,
+      "assists": 19,
+      "damage": 42191,
+      "taken": 54236,
+      "gold": 21681
+     },
+     {
+      "name": "두둠칫댄스",
+      "champion": "Leona",
+      "kills": 7,
+      "deaths": 12,
+      "assists": 31,
+      "damage": 29395,
+      "taken": 41689,
+      "gold": 15387
+     },
+     {
+      "name": "차좀빼주세요",
+      "champion": "Fiora",
+      "kills": 14,
+      "deaths": 15,
+      "assists": 17,
+      "damage": 40476,
+      "taken": 45958,
+      "gold": 16491
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-c66bc54fc6",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 82,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Nidalee",
+      "kills": 13,
+      "deaths": 12,
+      "assists": 39,
+      "damage": 60581,
+      "taken": 44288,
+      "gold": 20153
+     },
+     {
+      "name": "인생은단한방",
+      "champion": "Yone",
+      "kills": 16,
+      "deaths": 15,
+      "assists": 23,
+      "damage": 63041,
+      "taken": 46073,
+      "gold": 20386
+     },
+     {
+      "name": "정반푸",
+      "champion": "Skarner",
+      "kills": 22,
+      "deaths": 11,
+      "assists": 38,
+      "damage": 64285,
+      "taken": 65764,
+      "gold": 23597
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "Trundle",
+      "kills": 14,
+      "deaths": 10,
+      "assists": 40,
+      "damage": 37350,
+      "taken": 53121,
+      "gold": 21421
+     },
+     {
+      "name": "막창의 신 박진원",
+      "champion": "Varus",
+      "kills": 17,
+      "deaths": 11,
+      "assists": 25,
+      "damage": 37591,
+      "taken": 28117,
+      "gold": 21263
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 59,
+    "players": [
+     {
+      "name": "대장예성",
+      "champion": "KSante",
+      "kills": 8,
+      "deaths": 18,
+      "assists": 20,
+      "damage": 25882,
+      "taken": 76641,
+      "gold": 18593
+     },
+     {
+      "name": "문쭈갑갈치삼치농어광어우럭루어꾼",
+      "champion": "Volibear",
+      "kills": 25,
+      "deaths": 13,
+      "assists": 23,
+      "damage": 73716,
+      "taken": 43525,
+      "gold": 23992
+     },
+     {
+      "name": "강 세 민",
+      "champion": "Katarina",
+      "kills": 5,
+      "deaths": 21,
+      "assists": 19,
+      "damage": 31626,
+      "taken": 54883,
+      "gold": 17508
+     },
+     {
+      "name": "개뚝이",
+      "champion": "Xerath",
+      "kills": 9,
+      "deaths": 14,
+      "assists": 27,
+      "damage": 32842,
+      "taken": 35662,
+      "gold": 18857
+     },
+     {
+      "name": "뇌절금지무리금지",
+      "champion": "Ambessa",
+      "kills": 12,
+      "deaths": 16,
+      "assists": 21,
+      "damage": 55948,
+      "taken": 69459,
+      "gold": 19538
+     }
+    ]
+   }
+  ]
  }
 ]
