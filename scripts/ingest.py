@@ -9,6 +9,7 @@ kda_re = re.compile(r"(\d+)\s*/\s*(\d+)\s*/\s*(\d+)\s*$")
 num = lambda s: int(s.replace(",", "").replace(".", "").strip())
 
 def parse(text):
+    text = re.sub(r"\[([^\]\n]*)\]\(https?://[^)\s]*\)", r"\1", text)  # 닉네임에 붙은 링크 제거
     L = [l.rstrip("\n") for l in text.splitlines()]
     i, teams = 0, []
     while i < len(L):

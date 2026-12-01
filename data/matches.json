@@ -19871,5 +19871,124 @@
     ]
    }
   ]
+ },
+ {
+  "id": "op-6852cdd694",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": false,
+    "kills": 51,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "KSante",
+      "kills": 6,
+      "deaths": 13,
+      "assists": 18,
+      "damage": 31771,
+      "taken": 84521,
+      "gold": 17856
+     },
+     {
+      "name": "왕 자",
+      "champion": "Orianna",
+      "kills": 8,
+      "deaths": 9,
+      "assists": 36,
+      "damage": 35635,
+      "taken": 28714,
+      "gold": 19718
+     },
+     {
+      "name": "분위기 메이커",
+      "champion": "Ezreal",
+      "kills": 13,
+      "deaths": 16,
+      "assists": 18,
+      "damage": 61392,
+      "taken": 38670,
+      "gold": 19454
+     },
+     {
+      "name": "정반푸",
+      "champion": "Teemo",
+      "kills": 14,
+      "deaths": 14,
+      "assists": 19,
+      "damage": 29645,
+      "taken": 33417,
+      "gold": 20187
+     },
+     {
+      "name": "막창의 신 박진원",
+      "champion": "JarvanIV",
+      "kills": 10,
+      "deaths": 15,
+      "assists": 33,
+      "damage": 39941,
+      "taken": 46553,
+      "gold": 19914
+     }
+    ]
+   },
+   {
+    "win": true,
+    "kills": 67,
+    "players": [
+     {
+      "name": "우유넣은커피",
+      "champion": "Ekko",
+      "kills": 26,
+      "deaths": 12,
+      "assists": 21,
+      "damage": 42585,
+      "taken": 54533,
+      "gold": 22308
+     },
+     {
+      "name": "네이드코",
+      "champion": "Karthus",
+      "kills": 12,
+      "deaths": 22,
+      "assists": 35,
+      "damage": 52740,
+      "taken": 52220,
+      "gold": 19703
+     },
+     {
+      "name": "돈절레",
+      "champion": "Soraka",
+      "kills": 1,
+      "deaths": 6,
+      "assists": 54,
+      "damage": 20306,
+      "taken": 42283,
+      "gold": 18271
+     },
+     {
+      "name": "요시를버린마리오",
+      "champion": "Smolder",
+      "kills": 25,
+      "deaths": 7,
+      "assists": 20,
+      "damage": 82431,
+      "taken": 41051,
+      "gold": 23790
+     },
+     {
+      "name": "Carnifex",
+      "champion": "Karma",
+      "kills": 3,
+      "deaths": 4,
+      "assists": 55,
+      "damage": 18362,
+      "taken": 30642,
+      "gold": 18726
+     }
+    ]
+   }
+  ]
  }
 ]

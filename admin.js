@@ -10,6 +10,7 @@ const $ = (t, c, x) => { const e = document.createElement(t); if (c) e.className
 const champRe = /^[A-Za-z']+\d{1,2}$/, kdaRe = /(\d+)\s*\/\s*(\d+)\s*\/\s*(\d+)\s*$/;
 const num = s => parseInt(String(s).replace(/[,.]/g, "").trim(), 10);
 function parse(text) {
+  text = text.replace(/\[([^\]\n]*)\]\(https?:\/\/[^)\s]*\)/g, "$1"); // 닉네임에 붙은 링크 제거
   const L = text.split(/\r?\n/), teams = []; let i = 0;
   while (i < L.length) {
     const s = L[i].trim();
