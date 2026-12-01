@@ -19752,5 +19752,124 @@
     ]
    }
   ]
+ },
+ {
+  "id": "op-6522c75ead",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": false,
+    "kills": 37,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Maokai",
+      "kills": 5,
+      "deaths": 8,
+      "assists": 17,
+      "damage": 23468,
+      "taken": 64062,
+      "gold": 12417
+     },
+     {
+      "name": "대방역몽키스패너",
+      "champion": "Zac",
+      "kills": 3,
+      "deaths": 10,
+      "assists": 19,
+      "damage": 18698,
+      "taken": 53775,
+      "gold": 11876
+     },
+     {
+      "name": "붕 새",
+      "champion": "Shaco",
+      "kills": 13,
+      "deaths": 7,
+      "assists": 10,
+      "damage": 23425,
+      "taken": 27248,
+      "gold": 14613
+     },
+     {
+      "name": "분위기 메이커",
+      "champion": "Soraka",
+      "kills": 2,
+      "deaths": 6,
+      "assists": 26,
+      "damage": 12399,
+      "taken": 22904,
+      "gold": 12216
+     },
+     {
+      "name": "리얼비버",
+      "champion": "Kaisa",
+      "kills": 14,
+      "deaths": 9,
+      "assists": 13,
+      "damage": 40827,
+      "taken": 29179,
+      "gold": 15559
+     }
+    ]
+   },
+   {
+    "win": true,
+    "kills": 40,
+    "players": [
+     {
+      "name": "Denpasar",
+      "champion": "Kayle",
+      "kills": 5,
+      "deaths": 6,
+      "assists": 20,
+      "damage": 32067,
+      "taken": 24777,
+      "gold": 13819
+     },
+     {
+      "name": "Florescence",
+      "champion": "Jhin",
+      "kills": 15,
+      "deaths": 8,
+      "assists": 15,
+      "damage": 34171,
+      "taken": 19490,
+      "gold": 15998
+     },
+     {
+      "name": "빠커도F점멸",
+      "champion": "Kennen",
+      "kills": 3,
+      "deaths": 10,
+      "assists": 24,
+      "damage": 23066,
+      "taken": 20686,
+      "gold": 13298
+     },
+     {
+      "name": "털두가닥",
+      "champion": "TahmKench",
+      "kills": 6,
+      "deaths": 4,
+      "assists": 25,
+      "damage": 51985,
+      "taken": 31081,
+      "gold": 13645
+     },
+     {
+      "name": "숲의친구원국",
+      "champion": "Viego",
+      "kills": 11,
+      "deaths": 9,
+      "assists": 16,
+      "damage": 46079,
+      "taken": 36523,
+      "gold": 14238
+     }
+    ]
+   }
+  ]
  }
 ]
