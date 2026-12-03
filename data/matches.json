@@ -19990,5 +19990,1433 @@
     ]
    }
   ]
+ },
+ {
+  "id": "op-1e73f41c04",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 104,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Zac",
+      "kills": 13,
+      "deaths": 17,
+      "assists": 60,
+      "damage": 99029,
+      "taken": 196884,
+      "gold": 30958
+     },
+     {
+      "name": "분위기 메이커",
+      "champion": "Vi",
+      "kills": 24,
+      "deaths": 14,
+      "assists": 54,
+      "damage": 160162,
+      "taken": 317513,
+      "gold": 31645
+     },
+     {
+      "name": "정반푸",
+      "champion": "Gangplank",
+      "kills": 30,
+      "deaths": 18,
+      "assists": 34,
+      "damage": 138633,
+      "taken": 89784,
+      "gold": 33610
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "MissFortune",
+      "kills": 9,
+      "deaths": 15,
+      "assists": 73,
+      "damage": 127024,
+      "taken": 51205,
+      "gold": 30314
+     },
+     {
+      "name": "유니공주",
+      "champion": "Aurora",
+      "kills": 28,
+      "deaths": 24,
+      "assists": 39,
+      "damage": 222631,
+      "taken": 84166,
+      "gold": 32860
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 88,
+    "players": [
+     {
+      "name": "십섹씨",
+      "champion": "Illaoi",
+      "kills": 15,
+      "deaths": 19,
+      "assists": 33,
+      "damage": 222751,
+      "taken": 173840,
+      "gold": 30117
+     },
+     {
+      "name": "롤리폴리아다리",
+      "champion": "Kassadin",
+      "kills": 11,
+      "deaths": 23,
+      "assists": 34,
+      "damage": 76453,
+      "taken": 215138,
+      "gold": 27807
+     },
+     {
+      "name": "DADAEEQ",
+      "champion": "Malphite",
+      "kills": 37,
+      "deaths": 22,
+      "assists": 16,
+      "damage": 179165,
+      "taken": 65416,
+      "gold": 34354
+     },
+     {
+      "name": "성체 바위 게",
+      "champion": "Hecarim",
+      "kills": 14,
+      "deaths": 24,
+      "assists": 41,
+      "damage": 104721,
+      "taken": 141428,
+      "gold": 32083
+     },
+     {
+      "name": "Login중이다",
+      "champion": "Thresh",
+      "kills": 11,
+      "deaths": 16,
+      "assists": 45,
+      "damage": 78516,
+      "taken": 187928,
+      "gold": 28987
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-11e0837405",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": false,
+    "kills": 26,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Tristana",
+      "kills": 8,
+      "deaths": 9,
+      "assists": 9,
+      "damage": 6096,
+      "taken": 16605,
+      "gold": 10252
+     },
+     {
+      "name": "분위기 메이커",
+      "champion": "Galio",
+      "kills": 2,
+      "deaths": 13,
+      "assists": 17,
+      "damage": 20093,
+      "taken": 59573,
+      "gold": 8743
+     },
+     {
+      "name": "정반푸",
+      "champion": "Volibear",
+      "kills": 12,
+      "deaths": 9,
+      "assists": 9,
+      "damage": 27230,
+      "taken": 22544,
+      "gold": 11305
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "Trundle",
+      "kills": 1,
+      "deaths": 5,
+      "assists": 20,
+      "damage": 19197,
+      "taken": 17960,
+      "gold": 8901
+     },
+     {
+      "name": "The Lrelia",
+      "champion": "Smolder",
+      "kills": 3,
+      "deaths": 5,
+      "assists": 13,
+      "damage": 14234,
+      "taken": 11557,
+      "gold": 9540
+     }
+    ]
+   },
+   {
+    "win": true,
+    "kills": 41,
+    "players": [
+     {
+      "name": "조이의 정점",
+      "champion": "Aurora",
+      "kills": 19,
+      "deaths": 3,
+      "assists": 12,
+      "damage": 32430,
+      "taken": 13469,
+      "gold": 12043
+     },
+     {
+      "name": "배 밀",
+      "champion": "Soraka",
+      "kills": 1,
+      "deaths": 4,
+      "assists": 30,
+      "damage": 4344,
+      "taken": 12451,
+      "gold": 9061
+     },
+     {
+      "name": "건들면미드박을게",
+      "champion": "Graves",
+      "kills": 5,
+      "deaths": 9,
+      "assists": 18,
+      "damage": 19059,
+      "taken": 33771,
+      "gold": 10083
+     },
+     {
+      "name": "무엇을알고있을까",
+      "champion": "Viktor",
+      "kills": 8,
+      "deaths": 6,
+      "assists": 26,
+      "damage": 32566,
+      "taken": 18878,
+      "gold": 10570
+     },
+     {
+      "name": "키득키득",
+      "champion": "Senna",
+      "kills": 8,
+      "deaths": 4,
+      "assists": 24,
+      "damage": 22160,
+      "taken": 13147,
+      "gold": 11170
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-9254473ae0",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": false,
+    "kills": 48,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Zilean",
+      "kills": 6,
+      "deaths": 13,
+      "assists": 23,
+      "damage": 22535,
+      "taken": 23652,
+      "gold": 14481
+     },
+     {
+      "name": "순 기",
+      "champion": "Rumble",
+      "kills": 8,
+      "deaths": 11,
+      "assists": 25,
+      "damage": 45107,
+      "taken": 42739,
+      "gold": 14715
+     },
+     {
+      "name": "분위기 메이커",
+      "champion": "Fiora",
+      "kills": 9,
+      "deaths": 14,
+      "assists": 22,
+      "damage": 40319,
+      "taken": 68569,
+      "gold": 16074
+     },
+     {
+      "name": "정반푸",
+      "champion": "Bard",
+      "kills": 13,
+      "deaths": 11,
+      "assists": 17,
+      "damage": 36885,
+      "taken": 26747,
+      "gold": 16169
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "Hecarim",
+      "kills": 12,
+      "deaths": 15,
+      "assists": 24,
+      "damage": 35166,
+      "taken": 49440,
+      "gold": 16085
+     }
+    ]
+   },
+   {
+    "win": true,
+    "kills": 64,
+    "players": [
+     {
+      "name": "기미히끼힝",
+      "champion": "Malphite",
+      "kills": 12,
+      "deaths": 9,
+      "assists": 26,
+      "damage": 31435,
+      "taken": 25910,
+      "gold": 15577
+     },
+     {
+      "name": "이예빈",
+      "champion": "Sivir",
+      "kills": 3,
+      "deaths": 8,
+      "assists": 51,
+      "damage": 36696,
+      "taken": 25734,
+      "gold": 15446
+     },
+     {
+      "name": "열심히 하시잖아",
+      "champion": "Leblanc",
+      "kills": 19,
+      "deaths": 9,
+      "assists": 22,
+      "damage": 48099,
+      "taken": 28600,
+      "gold": 16918
+     },
+     {
+      "name": "라코코RAKOKO",
+      "champion": "Rengar",
+      "kills": 24,
+      "deaths": 11,
+      "assists": 22,
+      "damage": 44843,
+      "taken": 35244,
+      "gold": 18573
+     },
+     {
+      "name": "북극곰",
+      "champion": "Alistar",
+      "kills": 6,
+      "deaths": 11,
+      "assists": 39,
+      "damage": 29881,
+      "taken": 90440,
+      "gold": 14668
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-c380f12e13",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 82,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Nami",
+      "kills": 5,
+      "deaths": 10,
+      "assists": 64,
+      "damage": 14837,
+      "taken": 45812,
+      "gold": 24161
+     },
+     {
+      "name": "정반푸",
+      "champion": "Pantheon",
+      "kills": 17,
+      "deaths": 13,
+      "assists": 30,
+      "damage": 74792,
+      "taken": 94675,
+      "gold": 25516
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "AurelionSol",
+      "kills": 13,
+      "deaths": 18,
+      "assists": 42,
+      "damage": 47359,
+      "taken": 81012,
+      "gold": 24606
+     },
+     {
+      "name": "stacato",
+      "champion": "Cassiopeia",
+      "kills": 20,
+      "deaths": 13,
+      "assists": 38,
+      "damage": 61846,
+      "taken": 69432,
+      "gold": 27554
+     },
+     {
+      "name": "리얼비버",
+      "champion": "Twitch",
+      "kills": 27,
+      "deaths": 18,
+      "assists": 40,
+      "damage": 113761,
+      "taken": 66349,
+      "gold": 29982
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 72,
+    "players": [
+     {
+      "name": "요이무르",
+      "champion": "Lucian",
+      "kills": 21,
+      "deaths": 21,
+      "assists": 26,
+      "damage": 55378,
+      "taken": 57254,
+      "gold": 27368
+     },
+     {
+      "name": "경민강",
+      "champion": "Corki",
+      "kills": 24,
+      "deaths": 15,
+      "assists": 28,
+      "damage": 74386,
+      "taken": 57902,
+      "gold": 28353
+     },
+     {
+      "name": "조더니",
+      "champion": "Blitzcrank",
+      "kills": 4,
+      "deaths": 14,
+      "assists": 39,
+      "damage": 38047,
+      "taken": 109821,
+      "gold": 23300
+     },
+     {
+      "name": "D2TD5",
+      "champion": "Karthus",
+      "kills": 10,
+      "deaths": 14,
+      "assists": 41,
+      "damage": 90452,
+      "taken": 35418,
+      "gold": 25577
+     },
+     {
+      "name": "오우기",
+      "champion": "Lillia",
+      "kills": 13,
+      "deaths": 18,
+      "assists": 29,
+      "damage": 54981,
+      "taken": 71135,
+      "gold": 25323
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-ca90617cc2",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 69,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Sett",
+      "kills": 13,
+      "deaths": 14,
+      "assists": 24,
+      "damage": 38334,
+      "taken": 101613,
+      "gold": 22153
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "Fizz",
+      "kills": 16,
+      "deaths": 13,
+      "assists": 36,
+      "damage": 56836,
+      "taken": 44775,
+      "gold": 23709
+     },
+     {
+      "name": "stacato",
+      "champion": "Urgot",
+      "kills": 12,
+      "deaths": 9,
+      "assists": 30,
+      "damage": 34808,
+      "taken": 121580,
+      "gold": 23175
+     },
+     {
+      "name": "막창의 신 박진원",
+      "champion": "Qiyana",
+      "kills": 15,
+      "deaths": 15,
+      "assists": 22,
+      "damage": 55078,
+      "taken": 45244,
+      "gold": 23755
+     },
+     {
+      "name": "리얼비버",
+      "champion": "Jax",
+      "kills": 13,
+      "deaths": 15,
+      "assists": 31,
+      "damage": 46694,
+      "taken": 85953,
+      "gold": 22663
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 66,
+    "players": [
+     {
+      "name": "pgtourAplus",
+      "champion": "Ezreal",
+      "kills": 9,
+      "deaths": 10,
+      "assists": 31,
+      "damage": 80091,
+      "taken": 39962,
+      "gold": 23002
+     },
+     {
+      "name": "pgtourAminus",
+      "champion": "Caitlyn",
+      "kills": 23,
+      "deaths": 14,
+      "assists": 20,
+      "damage": 85485,
+      "taken": 48349,
+      "gold": 24835
+     },
+     {
+      "name": "Volante Murin",
+      "champion": "Janna",
+      "kills": 4,
+      "deaths": 11,
+      "assists": 48,
+      "damage": 44926,
+      "taken": 28830,
+      "gold": 21236
+     },
+     {
+      "name": "pgtourBplus",
+      "champion": "MasterYi",
+      "kills": 19,
+      "deaths": 16,
+      "assists": 29,
+      "damage": 101950,
+      "taken": 67581,
+      "gold": 26813
+     },
+     {
+      "name": "뽀동이1",
+      "champion": "Jayce",
+      "kills": 11,
+      "deaths": 18,
+      "assists": 33,
+      "damage": 54872,
+      "taken": 57938,
+      "gold": 21758
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-3d8199d9e0",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 81,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Ashe",
+      "kills": 4,
+      "deaths": 9,
+      "assists": 37,
+      "damage": 20345,
+      "taken": 19459,
+      "gold": 17401
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "Vayne",
+      "kills": 10,
+      "deaths": 13,
+      "assists": 27,
+      "damage": 45324,
+      "taken": 34025,
+      "gold": 18735
+     },
+     {
+      "name": "막창의 신 박진원",
+      "champion": "Mel",
+      "kills": 25,
+      "deaths": 10,
+      "assists": 27,
+      "damage": 56694,
+      "taken": 24233,
+      "gold": 21870
+     },
+     {
+      "name": "리얼비버",
+      "champion": "LeeSin",
+      "kills": 37,
+      "deaths": 12,
+      "assists": 26,
+      "damage": 112434,
+      "taken": 70456,
+      "gold": 23514
+     },
+     {
+      "name": "stacato",
+      "champion": "Rakan",
+      "kills": 5,
+      "deaths": 9,
+      "assists": 65,
+      "damage": 30524,
+      "taken": 89931,
+      "gold": 18544
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 51,
+    "players": [
+     {
+      "name": "늙고병듦",
+      "champion": "AurelionSol",
+      "kills": 12,
+      "deaths": 15,
+      "assists": 21,
+      "damage": 56846,
+      "taken": 60899,
+      "gold": 19788
+     },
+     {
+      "name": "넥서스",
+      "champion": "Zaahen",
+      "kills": 8,
+      "deaths": 16,
+      "assists": 19,
+      "damage": 31207,
+      "taken": 54572,
+      "gold": 18412
+     },
+     {
+      "name": "육각흑자",
+      "champion": "Pantheon",
+      "kills": 9,
+      "deaths": 19,
+      "assists": 13,
+      "damage": 28128,
+      "taken": 46300,
+      "gold": 17355
+     },
+     {
+      "name": "白雪ひな",
+      "champion": "Ezreal",
+      "kills": 3,
+      "deaths": 17,
+      "assists": 20,
+      "damage": 27824,
+      "taken": 49643,
+      "gold": 17225
+     },
+     {
+      "name": "궁극기",
+      "champion": "Ekko",
+      "kills": 19,
+      "deaths": 14,
+      "assists": 21,
+      "damage": 58174,
+      "taken": 70326,
+      "gold": 21263
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-ac522d81f9",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": false,
+    "kills": 78,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Teemo",
+      "kills": 7,
+      "deaths": 19,
+      "assists": 42,
+      "damage": 69868,
+      "taken": 51833,
+      "gold": 30173
+     },
+     {
+      "name": "절알려하지마세요",
+      "champion": "Vayne",
+      "kills": 21,
+      "deaths": 21,
+      "assists": 27,
+      "damage": 132475,
+      "taken": 71463,
+      "gold": 31470
+     },
+     {
+      "name": "stacato",
+      "champion": "Rumble",
+      "kills": 29,
+      "deaths": 20,
+      "assists": 33,
+      "damage": 136148,
+      "taken": 97262,
+      "gold": 34606
+     },
+     {
+      "name": "막창의 신 박진원",
+      "champion": "Alistar",
+      "kills": 8,
+      "deaths": 18,
+      "assists": 55,
+      "damage": 56379,
+      "taken": 193536,
+      "gold": 29433
+     },
+     {
+      "name": "리얼비버",
+      "champion": "Karthus",
+      "kills": 13,
+      "deaths": 30,
+      "assists": 48,
+      "damage": 130511,
+      "taken": 89115,
+      "gold": 30502
+     }
+    ]
+   },
+   {
+    "win": true,
+    "kills": 108,
+    "players": [
+     {
+      "name": "똥멍뭉이",
+      "champion": "AurelionSol",
+      "kills": 39,
+      "deaths": 10,
+      "assists": 44,
+      "damage": 169478,
+      "taken": 93199,
+      "gold": 39251
+     },
+     {
+      "name": "아로마골판지",
+      "champion": "Thresh",
+      "kills": 9,
+      "deaths": 18,
+      "assists": 70,
+      "damage": 39323,
+      "taken": 133124,
+      "gold": 29069
+     },
+     {
+      "name": "포기가빠르다",
+      "champion": "Olaf",
+      "kills": 19,
+      "deaths": 17,
+      "assists": 39,
+      "damage": 109361,
+      "taken": 112247,
+      "gold": 31266
+     },
+     {
+      "name": "가 베",
+      "champion": "Malphite",
+      "kills": 32,
+      "deaths": 19,
+      "assists": 37,
+      "damage": 117988,
+      "taken": 66759,
+      "gold": 35680
+     },
+     {
+      "name": "노하라 신노스케",
+      "champion": "Rakan",
+      "kills": 9,
+      "deaths": 15,
+      "assists": 65,
+      "damage": 25750,
+      "taken": 152081,
+      "gold": 29338
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-3422cf883e",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 43,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Maokai",
+      "kills": 3,
+      "deaths": 6,
+      "assists": 25,
+      "damage": 19247,
+      "taken": 37605,
+      "gold": 9832
+     },
+     {
+      "name": "stacato",
+      "champion": "Soraka",
+      "kills": 5,
+      "deaths": 2,
+      "assists": 31,
+      "damage": 6856,
+      "taken": 13510,
+      "gold": 10405
+     },
+     {
+      "name": "리얼비버",
+      "champion": "Azir",
+      "kills": 9,
+      "deaths": 3,
+      "assists": 23,
+      "damage": 32694,
+      "taken": 18556,
+      "gold": 11180
+     },
+     {
+      "name": "Dukbae",
+      "champion": "Alistar",
+      "kills": 7,
+      "deaths": 4,
+      "assists": 31,
+      "damage": 16751,
+      "taken": 42011,
+      "gold": 11014
+     },
+     {
+      "name": "골든실버",
+      "champion": "Hecarim",
+      "kills": 19,
+      "deaths": 7,
+      "assists": 14,
+      "damage": 43436,
+      "taken": 29445,
+      "gold": 13030
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 22,
+    "players": [
+     {
+      "name": "호날두",
+      "champion": "Aatrox",
+      "kills": 4,
+      "deaths": 9,
+      "assists": 9,
+      "damage": 29356,
+      "taken": 34334,
+      "gold": 9939
+     },
+     {
+      "name": "어쩌라고차단",
+      "champion": "Ezreal",
+      "kills": 4,
+      "deaths": 4,
+      "assists": 12,
+      "damage": 22781,
+      "taken": 11895,
+      "gold": 9684
+     },
+     {
+      "name": "성일고 뽀삐",
+      "champion": "Zed",
+      "kills": 5,
+      "deaths": 9,
+      "assists": 8,
+      "damage": 20296,
+      "taken": 15172,
+      "gold": 9953
+     },
+     {
+      "name": "성일고 리신",
+      "champion": "Renekton",
+      "kills": 3,
+      "deaths": 8,
+      "assists": 13,
+      "damage": 17764,
+      "taken": 36903,
+      "gold": 9520
+     },
+     {
+      "name": "성일고 티모",
+      "champion": "Katarina",
+      "kills": 6,
+      "deaths": 13,
+      "assists": 12,
+      "damage": 29874,
+      "taken": 42662,
+      "gold": 12743
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-6c2d0e80a2",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 60,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Sion",
+      "kills": 6,
+      "deaths": 8,
+      "assists": 26,
+      "damage": 16258,
+      "taken": 75297,
+      "gold": 13338
+     },
+     {
+      "name": "go to there",
+      "champion": "Karthus",
+      "kills": 5,
+      "deaths": 7,
+      "assists": 35,
+      "damage": 26321,
+      "taken": 15176,
+      "gold": 13262
+     },
+     {
+      "name": "skim",
+      "champion": "Graves",
+      "kills": 23,
+      "deaths": 9,
+      "assists": 21,
+      "damage": 51798,
+      "taken": 38466,
+      "gold": 16198
+     },
+     {
+      "name": "stacato",
+      "champion": "Ashe",
+      "kills": 7,
+      "deaths": 6,
+      "assists": 22,
+      "damage": 13424,
+      "taken": 14771,
+      "gold": 13308
+     },
+     {
+      "name": "리얼비버",
+      "champion": "Jayce",
+      "kills": 19,
+      "deaths": 7,
+      "assists": 18,
+      "damage": 45272,
+      "taken": 18447,
+      "gold": 15346
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 37,
+    "players": [
+     {
+      "name": "전장리각",
+      "champion": "Smolder",
+      "kills": 9,
+      "deaths": 9,
+      "assists": 19,
+      "damage": 28537,
+      "taken": 25401,
+      "gold": 14263
+     },
+     {
+      "name": "xiaoweixian",
+      "champion": "MonkeyKing",
+      "kills": 12,
+      "deaths": 14,
+      "assists": 5,
+      "damage": 21719,
+      "taken": 38145,
+      "gold": 13532
+     },
+     {
+      "name": "cl1oud",
+      "champion": "Yone",
+      "kills": 8,
+      "deaths": 13,
+      "assists": 12,
+      "damage": 32238,
+      "taken": 28534,
+      "gold": 12790
+     },
+     {
+      "name": "하율이아부지",
+      "champion": "Yasuo",
+      "kills": 5,
+      "deaths": 14,
+      "assists": 21,
+      "damage": 31624,
+      "taken": 36120,
+      "gold": 12311
+     },
+     {
+      "name": "스토니키",
+      "champion": "Veigar",
+      "kills": 3,
+      "deaths": 10,
+      "assists": 16,
+      "damage": 16315,
+      "taken": 30901,
+      "gold": 11686
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-594ac3663c",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 50,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "KogMaw",
+      "kills": 11,
+      "deaths": 7,
+      "assists": 25,
+      "damage": 39243,
+      "taken": 21845,
+      "gold": 19266
+     },
+     {
+      "name": "리얼비버",
+      "champion": "MasterYi",
+      "kills": 14,
+      "deaths": 14,
+      "assists": 16,
+      "damage": 33580,
+      "taken": 33627,
+      "gold": 19077
+     },
+     {
+      "name": "유동유동성",
+      "champion": "Ashe",
+      "kills": 1,
+      "deaths": 9,
+      "assists": 31,
+      "damage": 24873,
+      "taken": 15834,
+      "gold": 16064
+     },
+     {
+      "name": "Pokemon trainer",
+      "champion": "Singed",
+      "kills": 7,
+      "deaths": 12,
+      "assists": 28,
+      "damage": 30552,
+      "taken": 48799,
+      "gold": 17955
+     },
+     {
+      "name": "에이징커브직격탄",
+      "champion": "Hwei",
+      "kills": 17,
+      "deaths": 10,
+      "assists": 29,
+      "damage": 70335,
+      "taken": 26467,
+      "gold": 21798
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 52,
+    "players": [
+     {
+      "name": "원 빈",
+      "champion": "Nidalee",
+      "kills": 19,
+      "deaths": 8,
+      "assists": 20,
+      "damage": 47249,
+      "taken": 31328,
+      "gold": 19196
+     },
+     {
+      "name": "크리에이터 S",
+      "champion": "Janna",
+      "kills": 8,
+      "deaths": 11,
+      "assists": 15,
+      "damage": 14786,
+      "taken": 30780,
+      "gold": 17070
+     },
+     {
+      "name": "탄이로호",
+      "champion": "Ryze",
+      "kills": 8,
+      "deaths": 11,
+      "assists": 18,
+      "damage": 25324,
+      "taken": 34813,
+      "gold": 17472
+     },
+     {
+      "name": "히이익",
+      "champion": "Shen",
+      "kills": 10,
+      "deaths": 10,
+      "assists": 25,
+      "damage": 27189,
+      "taken": 36893,
+      "gold": 18173
+     },
+     {
+      "name": "BeePoo",
+      "champion": "Sett",
+      "kills": 7,
+      "deaths": 10,
+      "assists": 19,
+      "damage": 23636,
+      "taken": 74819,
+      "gold": 17553
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-ad0dd1a223",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 1,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Galio",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 1,
+      "damage": 704,
+      "taken": 637,
+      "gold": 1979
+     },
+     {
+      "name": "그래블믄겜안하지",
+      "champion": "Malphite",
+      "kills": 0,
+      "deaths": 1,
+      "assists": 1,
+      "damage": 270,
+      "taken": 1039,
+      "gold": 1929
+     },
+     {
+      "name": "SonataHybrid",
+      "champion": "Mordekaiser",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0,
+      "damage": 509,
+      "taken": 747,
+      "gold": 1975
+     },
+     {
+      "name": "잭 스패로우",
+      "champion": "Zilean",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 1,
+      "damage": 812,
+      "taken": 204,
+      "gold": 1951
+     },
+     {
+      "name": "리얼비버",
+      "champion": "Rengar",
+      "kills": 1,
+      "deaths": 0,
+      "assists": 0,
+      "damage": 456,
+      "taken": 334,
+      "gold": 2586
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 1,
+    "players": [
+     {
+      "name": "뭐하까요",
+      "champion": "Riven",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0,
+      "damage": 0,
+      "taken": 0,
+      "gold": 1850
+     },
+     {
+      "name": "Like You Do",
+      "champion": "Thresh",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 1,
+      "damage": 379,
+      "taken": 378,
+      "gold": 1968
+     },
+     {
+      "name": "바둑대장",
+      "champion": "Volibear",
+      "kills": 1,
+      "deaths": 0,
+      "assists": 0,
+      "damage": 1172,
+      "taken": 347,
+      "gold": 2194
+     },
+     {
+      "name": "시원타조아",
+      "champion": "Shyvana",
+      "kills": 0,
+      "deaths": 1,
+      "assists": 1,
+      "damage": 144,
+      "taken": 1192,
+      "gold": 1936
+     },
+     {
+      "name": "포킹지옥맨",
+      "champion": "Amumu",
+      "kills": 0,
+      "deaths": 0,
+      "assists": 1,
+      "damage": 637,
+      "taken": 1211,
+      "gold": 1940
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "op-75f27ca749",
+  "date": null,
+  "source": "paste",
+  "teams": [
+   {
+    "win": true,
+    "kills": 65,
+    "players": [
+     {
+      "name": "Rstudio",
+      "champion": "Caitlyn",
+      "kills": 14,
+      "deaths": 13,
+      "assists": 22,
+      "damage": 20007,
+      "taken": 35124,
+      "gold": 19844
+     },
+     {
+      "name": "SonataHybrid",
+      "champion": "Nautilus",
+      "kills": 8,
+      "deaths": 8,
+      "assists": 37,
+      "damage": 37360,
+      "taken": 109493,
+      "gold": 18840
+     },
+     {
+      "name": "리얼비버",
+      "champion": "Varus",
+      "kills": 20,
+      "deaths": 13,
+      "assists": 23,
+      "damage": 56970,
+      "taken": 31373,
+      "gold": 20337
+     },
+     {
+      "name": "너왜또죽어",
+      "champion": "Maokai",
+      "kills": 9,
+      "deaths": 13,
+      "assists": 37,
+      "damage": 46664,
+      "taken": 42754,
+      "gold": 18799
+     },
+     {
+      "name": "채팅치지마",
+      "champion": "Zac",
+      "kills": 14,
+      "deaths": 13,
+      "assists": 34,
+      "damage": 68839,
+      "taken": 115548,
+      "gold": 19870
+     }
+    ]
+   },
+   {
+    "win": false,
+    "kills": 60,
+    "players": [
+     {
+      "name": "애기원딜왕자",
+      "champion": "Riven",
+      "kills": 17,
+      "deaths": 12,
+      "assists": 24,
+      "damage": 59553,
+      "taken": 66433,
+      "gold": 20341
+     },
+     {
+      "name": "오야봉지",
+      "champion": "Ashe",
+      "kills": 6,
+      "deaths": 12,
+      "assists": 25,
+      "damage": 36426,
+      "taken": 35010,
+      "gold": 17675
+     },
+     {
+      "name": "케인오른쪽젖꼭찌",
+      "champion": "Aurora",
+      "kills": 16,
+      "deaths": 14,
+      "assists": 29,
+      "damage": 79805,
+      "taken": 44519,
+      "gold": 19884
+     },
+     {
+      "name": "정공주",
+      "champion": "Sett",
+      "kills": 7,
+      "deaths": 13,
+      "assists": 22,
+      "damage": 60363,
+      "taken": 65301,
+      "gold": 17377
+     },
+     {
+      "name": "1처형 900골드",
+      "champion": "Qiyana",
+      "kills": 14,
+      "deaths": 14,
+      "assists": 18,
+      "damage": 80516,
+      "taken": 37884,
+      "gold": 18815
+     }
+    ]
+   }
+  ]
  }
 ]
